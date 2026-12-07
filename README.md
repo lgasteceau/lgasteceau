@@ -31,9 +31,8 @@
   <img src="https://img.shields.io/badge/React-176579?logo=react&amp;logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/Three.js-24292F?logo=threedotjs&amp;logoColor=white" alt="Three.js">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-0C6D86?logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Java-985318?logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-477D24?logo=springboot&amp;logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Angular-B51455?logo=angular&amp;logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-176BB4?logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Tone.js-6A3D8F" alt="Tone.js">
+  <img src="https://img.shields.io/badge/Web%20MIDI-8B491F?logo=midi&amp;logoColor=white" alt="Web MIDI">
+  <img src="https://img.shields.io/badge/Vitest-4D682F?logo=vitest&amp;logoColor=white" alt="Vitest">
+  <img src="https://img.shields.io/badge/Playwright-286B37" alt="Playwright">
 </p>
